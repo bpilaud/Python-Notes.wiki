@@ -29,3 +29,12 @@ Using HTML Tags to make nice Python Notes <br>
 
 Using markdown cheatsheet to make nice Python Notes <br>
     __(https://medium.com/ibm-data-science-experience/markdown-for-jupyter-notebooks-cheatsheet-386c05aeebed)__<br>
+
+<a id='comments'></a>  <a href='#table'>Comment Examples</a>
+
+# This is a simple line comment
+###
+### is a multi lined comment (use """)
+###
+
+<a id='strings'></a>  <a href='#table'>String Examples</a>
